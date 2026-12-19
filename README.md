@@ -23,3 +23,8 @@ A complete, synthesizable single-cycle **RV32I RISC-V System-on-Chip (SoC)** int
     iverilog -o rv32i_soc.vvp rtl/*.v tb/tb_rv32i_soc.v
     vvp rv32i_soc.vvp
     gtkwave rv32i_soc.vcd &
+
+## Simulation Waveform
+End-to-end RV32I SoC verification showing firmware execution, Data RAM readback (`0x000000A5`), SPI Mode 0 loopback (`0xA5`), and UART 8N1 loopback (`0x41`) with `errors = 0`.
+
+![RV32I SoC GTKWave Waveform](docs/rv32i_soc_waveform.png)
